@@ -82,6 +82,7 @@
 - [Bhuvanesh](https://github.com/bhw-git)
 - [Mohd Hammad Yousuf]
 - James
+- [Soukaina] (https://github.com/zsoukaina)
 - [Labeeb Bilal](https://github.com/Labeeb-bilal)
 - [Jonatha Carvalho](https://github.com/jowgaze)
 - [Mohamed Irsath](https://github.com/mohamedirsath07)
